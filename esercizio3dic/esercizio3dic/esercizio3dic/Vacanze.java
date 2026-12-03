@@ -14,19 +14,17 @@ public class Vacanze {
 	}
 	public void mostraGiorniVacanze() {
 
-	    if (anniDiServizio < 1) {
-	        System.out.println(giorniVacanze[0]);
-	    }
-	    else if (anniDiServizio <= 3) {
-	        System.out.println(giorniVacanze[1]);
-	    }
-	    else if (anniDiServizio <= 5) {
-	        System.out.println(giorniVacanze[2]);
-	    }
-	    else {
-	        System.out.println(giorniVacanze[3]);
-	    }
-	
-
+	 if(anniDiServizio<0) {
+		 System.out.println("valore non valido");
+	 }
+	 else {
+		 System.out.println(
+				 giorniVacanze[
+				               anniDiServizio <1 ? 0 :
+				            	   anniDiServizio <=3 ? 1 :
+				            		   anniDiServizio <=5 ? 2 : 3
+				            		   
+				               ]);
+	 }
+	 }
 	}
-}
